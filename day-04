@@ -1,0 +1,21 @@
+This assignment focuses on understanding authentication and authorization, their key differences, and their role in securing REST APIs. It also explores about its workflow, token-based access, and its application in healthcare interoperability. Below mentioned are my resources.
+
+Articles
+
+https://auth0.com/intro-to-iam/what-is-oauth-2?utm_source=chatgpt.com
+
+https://learn.microsoft.com/en-us/entra/architecture/auth-oauth2?utm_source=chatgpt.com
+
+https://www.oauth.com/?utm_source=chatgpt.com
+
+https://developers.google.com/identity/protocols/oauth2?utm_source=chatgpt.com
+
+https://hl7.org/fhir/smart-app-launch/app-launch.html?utm_source=chatgpt.com
+
+Videos
+https://youtu.be/ZV5yTm4pT8g?si=nsC4vDivDXw2_wkU
+
+https://m.youtube.com/watch?v=woFaVMP_Kio&pp=4gcNEgtjaGF0Z3B0LmNvbQ%3D%3D
+
+https://youtu.be/tkQJSHFsduY?si=GLwUvaat5qQ6Kk3b
+
