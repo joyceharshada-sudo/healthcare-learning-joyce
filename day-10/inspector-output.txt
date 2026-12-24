@@ -1,0 +1,13 @@
+FHIR resourceType occurrences: {Bundle=1, CarePlan=1, CareTeam=1, Claim=29, Condition=30, Coverage=29, Device=3, DiagnosticReport=70, DocumentReference=28, Encounter=28, ExplanationOfBenefit=29, ImagingStudy=1, Immunization=13, Medication=1, MedicationAdministration=1, MedicationRequest=1, Observation=249, Patient=1, Procedure=133, Provenance=1, ServiceRequest=29, SupplyDelivery=30}
+C-CDA sections found: 11
+- Allergies
+- Medications
+- Diagnostic Results
+- Problems
+- Surgeries
+- Encounters
+- Vital Signs
+- Immunizations
+- Plan of Care
+- Social History
+- Functional Status
